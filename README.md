@@ -6,9 +6,9 @@
 
 *Paint the model, not the texture.*
 
-A 3D hand-painting app for Windows. Open a model and paint colour, depth and gloss straight onto it, the way you'd paint in a 2D art program. Layers, masks, generators and gradient maps are all there when you need them, and Claude or ChatGPT can paint with you. Free.
+A 3D hand-painting app for Windows. Open a model and paint colour, depth, gloss and metal straight onto it, the way you'd paint in a 2D art program. Layers, masks, generators and gradient maps are all there when you need them, and Claude or ChatGPT can paint with you. Free.
 
-<a href="https://github.com/Vyrzou/Brushwork/releases/download/v0.2.0/Brushwork-0.2.0-Windows.zip"><img src="media/get-windows.svg" width="250" height="56" alt="Download for Windows"></a>
+<a href="https://github.com/Vyrzou/Brushwork/releases/download/v0.3.0/Brushwork-0.3.0-Windows.zip"><img src="media/get-windows.svg" width="250" height="56" alt="Download for Windows"></a>
 
 Windows 10 and 11 &nbsp;·&nbsp; Works with a mouse or a pen tablet
 
@@ -28,7 +28,7 @@ Windows 10 and 11 &nbsp;·&nbsp; Works with a mouse or a pen tablet
 
 ## Download and install
 
-1. [**Download Brushwork for Windows**](https://github.com/Vyrzou/Brushwork/releases/download/v0.2.0/Brushwork-0.2.0-Windows.zip).
+1. [**Download Brushwork for Windows**](https://github.com/Vyrzou/Brushwork/releases/download/v0.3.0/Brushwork-0.3.0-Windows.zip).
 2. Right-click the zip, choose **Extract All**, and put the folder wherever you like.
 3. Open **Brushwork.exe**. If Windows shows **"Windows protected your PC"**, click **More info**, then **Run anyway**. You see this because Brushwork isn't code-signed: a signing certificate costs money every year.
 
@@ -44,7 +44,7 @@ Older versions are on the [Releases page](https://github.com/Vyrzou/Brushwork/re
 - **Paint, erase, smudge and blur** with pen pressure on size and strength. Hold **Shift** to blend as you go.
 - **Ready-made brushes** for sketching, inking, blending, oil and watercolour. Make your own in the brush maker, with any of the 26 tips or your own pictures.
 - **Brush texture.** Paper, canvas, noise or your own picture breaks up every dab. It sits on the model in 3D, so there are no seams.
-- **Colour, depth and gloss** are painted together or one at a time, and the view shows the bumps and shine as you paint.
+- **Colour, depth, gloss and metal** are painted together or one at a time, and the view shows the bumps, shine and bare metal as you paint.
 - **Mirror** across X, Y or Z, across any vertex, or around the model's origin.
 - **Selections:** rectangle, ellipse, lasso, polygon and magic wand. Right-click to cancel one you're drawing.
 - **Fill bucket, gradient fill, colour picker and stencils.** Strokes that cross a UV seam blend across it cleanly.

@@ -8,7 +8,7 @@
 
 A 3D hand-painting app for Windows. Open a model and paint colour, depth, gloss and metal straight onto it, the way you'd paint in a 2D art program. Layers, masks, generators and gradient maps are all there when you need them, and Claude or ChatGPT can paint with you. Free.
 
-<a href="https://github.com/Vyrzou/Brushwork/releases/download/v0.3.0/Brushwork-0.3.0-Windows.zip"><img src="media/get-windows.svg" width="250" height="56" alt="Download for Windows"></a>
+<a href="https://github.com/Vyrzou/Brushwork/releases/download/v0.3.1/Brushwork-0.3.1-Windows.zip"><img src="media/get-windows.svg" width="250" height="56" alt="Download for Windows"></a>
 
 Windows 10 and 11 &nbsp;·&nbsp; Works with a mouse or a pen tablet
 
@@ -28,11 +28,11 @@ Windows 10 and 11 &nbsp;·&nbsp; Works with a mouse or a pen tablet
 
 ## Download and install
 
-1. [**Download Brushwork for Windows**](https://github.com/Vyrzou/Brushwork/releases/download/v0.3.0/Brushwork-0.3.0-Windows.zip).
+1. [**Download Brushwork for Windows**](https://github.com/Vyrzou/Brushwork/releases/download/v0.3.1/Brushwork-0.3.1-Windows.zip).
 2. Right-click the zip, choose **Extract All**, and put the folder wherever you like.
 3. Open **Brushwork.exe**. If Windows shows **"Windows protected your PC"**, click **More info**, then **Run anyway**. You see this because Brushwork isn't code-signed: a signing certificate costs money every year.
 
-There's nothing to install and you don't need admin rights. To remove it, delete the folder.
+There's nothing to install and you don't need admin rights. To remove it, delete the folder. From 0.3.1 on, Brushwork can update itself in **Settings → Updates**.
 
 **You need:** Windows 10 or 11 (64-bit) and a graphics card that runs WebGL 2, which almost every PC from the last ten years has. A pen tablet is optional.
 
@@ -41,8 +41,9 @@ Older versions are on the [Releases page](https://github.com/Vyrzou/Brushwork/re
 ## What it does
 
 ### Paint
-- **Paint, erase, smudge and blur** with pen pressure on size and strength. Hold **Shift** to blend as you go.
-- **Ready-made brushes** for sketching, inking, blending, oil and watercolour. Make your own in the brush maker, with any of the 26 tips or your own pictures.
+- **Paint, erase, smudge and blur** with pen pressure on size and strength. Hold **Shift** to blend and **Ctrl** to erase as you go.
+- **Ready-made brushes** for sketching, inking, blending, oil and watercolour. Make your own in the brush maker, with any of the built-in tips or your own pictures. Star your favourites to keep them on top.
+- **Round, square and triangle brushes** one click away, and **erasers** from kneaded and soft to hard block, plus your own.
 - **Brush texture.** Paper, canvas, noise or your own picture breaks up every dab. It sits on the model in 3D, so there are no seams.
 - **Colour, depth, gloss and metal** are painted together or one at a time, and the view shows the bumps, shine and bare metal as you paint.
 - **Mirror** across X, Y or Z, across any vertex, or around the model's origin.
@@ -53,6 +54,7 @@ Older versions are on the [Releases page](https://github.com/Vyrzou/Brushwork/re
 - **Layers and folders** with 23 blend modes, opacity, lock, and texture sets: one for each material on the model.
 - **Masks.** Paint them by hand, or stack generators on them: curvature, cavity, position, facing, noise, edge wear, dirt, drips, patterns and anchor points.
 - **Anchor points.** Make a layer an anchor and other masks follow it, so painting a scratch also paints its rust.
+- **One-colour layers.** Turn what you painted into one colour and change it whenever you like. Your own colours stay underneath.
 - **Fill layers and smart masks** for quick worn edges, dirt in creases, dust on top and more.
 - **Gradient maps** recolour everything under them. Use the built-in ones, import Photoshop .GRD files, or save your own.
 
@@ -76,7 +78,7 @@ Brushwork has a built-in [MCP](https://modelcontextprotocol.io) server, so an AI
 
 ### Make it yours
 - **Two workspaces:** Paint, and Texture with the flat texture beside the model. Panels can be docked anywhere.
-- **Themes** and your own colours.
+- **Themes** and your own colours, saved as presets or as files to share.
 - **Every key can be changed**, and so can every pen or mouse drag, including your tablet's side buttons.
 - **Sun direction and shadows** in the view, to check how the paint holds up in different light.
 

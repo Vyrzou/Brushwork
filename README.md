@@ -8,7 +8,7 @@
 
 A 3D hand-painting app for Windows. Open a model and paint colour, depth, gloss and metal straight onto it, the way you'd paint in a 2D art program. Layers, masks, generators and gradient maps are all there when you need them, and Claude or ChatGPT can paint with you. Free.
 
-<a href="https://github.com/Vyrzou/Brushwork/releases/download/v0.3.1/Brushwork-0.3.1-Windows.zip"><img src="media/get-windows.svg" width="250" height="56" alt="Download for Windows"></a>
+<a href="https://github.com/Vyrzou/Brushwork/releases/download/v0.3.2/Brushwork-0.3.2-Windows.zip"><img src="media/get-windows.svg" width="250" height="56" alt="Download for Windows"></a>
 
 Windows 10 and 11 &nbsp;·&nbsp; Works with a mouse or a pen tablet
 
@@ -28,11 +28,11 @@ Windows 10 and 11 &nbsp;·&nbsp; Works with a mouse or a pen tablet
 
 ## Download and install
 
-1. [**Download Brushwork for Windows**](https://github.com/Vyrzou/Brushwork/releases/download/v0.3.1/Brushwork-0.3.1-Windows.zip).
+1. [**Download Brushwork for Windows**](https://github.com/Vyrzou/Brushwork/releases/download/v0.3.2/Brushwork-0.3.2-Windows.zip).
 2. Right-click the zip, choose **Extract All**, and put the folder wherever you like.
 3. Open **Brushwork.exe**. If Windows shows **"Windows protected your PC"**, click **More info**, then **Run anyway**. You see this because Brushwork isn't code-signed: a signing certificate costs money every year.
 
-There's nothing to install and you don't need admin rights. To remove it, delete the folder. From 0.3.1 on, Brushwork can update itself in **Settings → Updates**.
+There's nothing to install and you don't need admin rights. Brushwork updates itself in **Settings → Updates and uninstall**, and you can uninstall it there or from the installed apps list in Windows.
 
 **You need:** Windows 10 or 11 (64-bit) and a graphics card that runs WebGL 2, which almost every PC from the last ten years has. A pen tablet is optional.
 
@@ -79,6 +79,7 @@ Brushwork has a built-in [MCP](https://modelcontextprotocol.io) server, so an AI
 ### Make it yours
 - **Two workspaces:** Paint, and Texture with the flat texture beside the model. Panels can be docked anywhere.
 - **Themes** and your own colours, saved as presets or as files to share.
+- **Docks you can move and resize**, so you see as many brushes as you like.
 - **Every key can be changed**, and so can every pen or mouse drag, including your tablet's side buttons.
 - **Sun direction and shadows** in the view, to check how the paint holds up in different light.
 

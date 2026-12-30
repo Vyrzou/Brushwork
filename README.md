@@ -8,7 +8,7 @@
 
 A 3D hand-painting app for Windows. Open a model and paint colour, depth, gloss and metal straight onto it, the way you'd paint in a 2D art program. Layers, masks, generators and gradient maps are all there when you need them, and Claude or ChatGPT can paint with you. Free.
 
-<a href="https://github.com/Vyrzou/Brushwork/releases/download/v0.3.2/Brushwork-0.3.2-Windows.zip"><img src="media/get-windows.svg" width="250" height="56" alt="Download for Windows"></a>
+<a href="https://github.com/Vyrzou/Brushwork/releases/download/v0.3.4/Brushwork-0.3.4-Windows.zip"><img src="media/get-windows.svg" width="250" height="56" alt="Download for Windows"></a>
 
 Windows 10 and 11 &nbsp;·&nbsp; Works with a mouse or a pen tablet
 
@@ -28,7 +28,7 @@ Windows 10 and 11 &nbsp;·&nbsp; Works with a mouse or a pen tablet
 
 ## Download and install
 
-1. [**Download Brushwork for Windows**](https://github.com/Vyrzou/Brushwork/releases/download/v0.3.2/Brushwork-0.3.2-Windows.zip).
+1. [**Download Brushwork for Windows**](https://github.com/Vyrzou/Brushwork/releases/download/v0.3.4/Brushwork-0.3.4-Windows.zip).
 2. Right-click the zip, choose **Extract All**, and put the folder wherever you like.
 3. Open **Brushwork.exe**. If Windows shows **"Windows protected your PC"**, click **More info**, then **Run anyway**. You see this because Brushwork isn't code-signed: a signing certificate costs money every year.
 
@@ -42,6 +42,7 @@ Older versions are on the [Releases page](https://github.com/Vyrzou/Brushwork/re
 
 ### Paint
 - **Paint, erase, smudge and blur** with pen pressure on size and strength. Hold **Shift** to blend and **Ctrl** to erase as you go.
+- **Pieces.** Click a piece of the model and it takes your colour, as matte, metal or gem. Shadows, dark creases, bright edges and metal shine are painted for you, and you can adjust them at any time.
 - **Ready-made brushes** for sketching, inking, blending, oil and watercolour. Make your own in the brush maker, with any of the built-in tips or your own pictures. Star your favourites to keep them on top.
 - **Round, square and triangle brushes** one click away, and **erasers** from kneaded and soft to hard block, plus your own.
 - **Brush texture.** Paper, canvas, noise or your own picture breaks up every dab. It sits on the model in 3D, so there are no seams.
@@ -65,7 +66,8 @@ Older versions are on the [Releases page](https://github.com/Vyrzou/Brushwork/re
 
 ### Files
 - **Opens** OBJ, FBX, glTF and GLB models, and Substance Painter textures.
-- **Exports** PNG maps named for Roblox SurfaceAppearance or Substance Painter, or every map: colour, normal, roughness, metalness, height and AO.
+- **Exports** PNG maps named for Roblox SurfaceAppearance, Unreal Engine 5 or Substance Painter, or every map: colour, normal, roughness, metalness, height and AO. Include the 3D model if you like, in a tidy folder or in folders you choose.
+- **Unreal Engine 5** gets the model and its textures together, with a DirectX normal map and AO, roughness and metal packed into one ORM texture.
 
 ### Paint with Claude or ChatGPT
 Brushwork has a built-in [MCP](https://modelcontextprotocol.io) server, so an AI app can make textures in it while you watch. Ask it for "worn stone with moss on top" or "paint this sword like a hand-painted RPG prop", and it builds the layers the way you would.
@@ -88,6 +90,7 @@ Brushwork has a built-in [MCP](https://modelcontextprotocol.io) server, so an AI
 | Key | Action |
 |---|---|
 | B / E / S / R | Paint / erase / smudge / blur |
+| U | Colour pieces |
 | G | Fill bucket |
 | I | Pick a colour |
 | L / Q / W | Lasso / rectangle / magic wand select |
